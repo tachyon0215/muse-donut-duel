@@ -17,7 +17,7 @@ Dough: flour 1000g, instant yeast 14g, sugar 100g, salt 18g, eggs 200g (4, beate
 4 Roll to 1.5cm; cut 8cm rings (3cm hole) onto parchment squares.
 5 Proof 35-45 min at 26C until puffy; a dent springs back slowly.
 6 Fry at 175C, 60-75 sec per side, small batches; drain on a rack, not paper.
-Glaze 1 vanilla: icing sugar 200g, milk 45g, vanilla seeds; dip warm tops.
+Glaze 1 vanilla: icing sugar 200g, milk 45g, seeds of 1 vanilla pod; dip warm tops.
 Glaze 2 chocolate: chocolate 150g, butter 20g, milk 30g; melt, dip, set 10 min.
 Tips: 1 Hold oil at 170-180C: cooler soaks in, hotter leaves raw centres. 2 Proof until puffy only, or rings collapse and drink oil. 3 Butter late keeps crumb soft; rack-cool, seal, eat in 24h."""
 
